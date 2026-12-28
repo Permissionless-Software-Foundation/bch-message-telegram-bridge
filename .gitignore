@@ -1,0 +1,28 @@
+# Logs
+logs/*.log
+*.log
+npm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Bridge state journal (runtime, never commit)
+data/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Dependencies
+node_modules/
+
+# Local environment / secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+*.swp
