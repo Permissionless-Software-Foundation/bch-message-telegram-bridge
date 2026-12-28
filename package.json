@@ -1,0 +1,41 @@
+{
+  "name": "bch-message-telegram-bridge",
+  "version": "0.1.0",
+  "description": "Daemon bridging the paid PSF BCH-message rail to a Telegram channel (signal-gated inbound, thread-gated outbound).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "mocha --exit --timeout 15000 --recursive test/unit/",
+    "lint": "standard"
+  },
+  "keywords": [
+    "bitcoin cash",
+    "bch",
+    "telegram",
+    "messaging",
+    "bridge",
+    "psf"
+  ],
+  "author": "Chris Troutner <chris.troutner@gmail.com>",
+  "license": "MIT",
+  "repository": "Permissionless-Software-Foundation/bch-message-telegram-bridge",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "bch-message-lib": "^2.6.2",
+    "minimal-slp-wallet": "latest"
+  },
+  "devDependencies": {
+    "chai": "4.3.0",
+    "mocha": "10.0.0",
+    "sinon": "22.1.0",
+    "standard": "17.0.0"
+  },
+  "standard": {
+    "env": [
+      "node",
+      "mocha"
+    ]
+  }
+}
